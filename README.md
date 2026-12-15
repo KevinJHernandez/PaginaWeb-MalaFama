@@ -3,11 +3,15 @@
 # MalaFama
 ### Una presencia digital con carácter.
 
-**🧴 Perfumería** · **💻 Laptop** · **📱 Móvil** · **✨ Creación asistida por IA**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Diseño responsive](https://img.shields.io/badge/Dise%C3%B1o-Responsive-C71735?style=flat-square)
+![Creación asistida por IA](https://img.shields.io/badge/Creaci%C3%B3n-IA_asistida-24292F?style=flat-square)
 
 Una experiencia web creada para presentar una tienda de perfumes con una identidad visual propia, productos protagonistas y una navegación clara.
 
-[**Explorar la página ↗**](https://malafama-mx.netlify.app/)
+[![Visitar MalaFama](https://img.shields.io/badge/Visitar-MalaFama-C71735?style=for-the-badge)](https://malafama-mx.netlify.app/)
 
 </div>
 
