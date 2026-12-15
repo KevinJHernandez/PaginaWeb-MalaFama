@@ -50,12 +50,6 @@ La inteligencia artificial se utilizó como apoyo durante la creación y mejora 
 
 Las decisiones y ajustes se fueron guiando por las necesidades de la tienda y la identidad de MalaFama.
 
-## 🎨 Galería de presentación
-
-| Vista completa | Experiencia móvil |
-| --- | --- |
-| ![Laptop y celular](assets/malafama-laptop-mobile.png) | ![Celular](assets/malafama-mobile.png) |
-
 *Las imágenes son composiciones promocionales creadas con apoyo de IA a partir de vistas del diseño de la página. El catálogo y las campañas del sitio pueden cambiar.*
 
 ---
