@@ -8,6 +8,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
 ![Diseño responsive](https://img.shields.io/badge/Dise%C3%B1o-Responsive-C71735?style=flat-square)
 ![Creación asistida por IA](https://img.shields.io/badge/Creaci%C3%B3n-IA_asistida-24292F?style=flat-square)
+![Pedidos con PDF](https://img.shields.io/badge/Pedidos-PDF-A56B24?style=flat-square)
+![WhatsApp](https://img.shields.io/badge/Contacto-WhatsApp-167C44?style=flat-square&logo=whatsapp&logoColor=white)
 
 Una experiencia web creada para presentar una tienda de perfumes con una identidad visual propia, productos protagonistas y una navegación clara.
 
