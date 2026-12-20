@@ -1,7 +1,7 @@
 <div align="center">
 
 # MalaFama
-### Una presencia digital con carácter.
+### Tu esencia. Tu identidad. Tu fama.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
@@ -15,7 +15,7 @@ Una experiencia web creada para presentar una tienda de perfumes con una identid
 
 </div>
 
-![MalaFama en laptop y celular](assets/malafama-laptop-mobile.png)
+![MalaFama en laptop y tres celulares: portada, catálogo, ofertas y formulario de pedido](assets/malafama-conjunto-actual.jpg)
 
 ## 🖤 El proyecto
 
@@ -34,11 +34,15 @@ El objetivo: que la marca tenga un espacio propio donde mostrar su colección y 
 | 📱 | **Diseño adaptable:** una experiencia que se acomoda a computadora y celular. |
 | 🌗 | **Identidad visual:** marca protagonista, contraste cuidado y opción de tema claro u oscuro. |
 
-## 📱 La marca, también en tu mano
+## 🖥️ MalaFama en computadora
+
+![Portada de MalaFama en laptop](assets/malafama-laptop-actual.jpg)
+
+## 📱 El catálogo en celular
 
 <div align="center">
 
-<img src="assets/malafama-mobile.png" alt="Presentación móvil de MalaFama" width="620">
+<img src="assets/malafama-movil-actual.jpg" alt="Catálogo y ofertas de perfumes en celular" width="620">
 
 </div>
 
@@ -50,7 +54,7 @@ La inteligencia artificial se utilizó como apoyo durante la creación y mejora 
 
 Las decisiones y ajustes se fueron guiando por las necesidades de la tienda y la identidad de MalaFama.
 
-*Las imágenes son composiciones promocionales creadas con apoyo de IA a partir de vistas del diseño de la página. El catálogo y las campañas del sitio pueden cambiar.*
+*Las composiciones muestran capturas reales de MalaFama sobre escenas creadas con apoyo de IA. El formulario de pedido usa datos ficticios.*
 
 ---
 
