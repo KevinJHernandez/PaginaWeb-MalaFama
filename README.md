@@ -44,7 +44,7 @@ El objetivo: que la marca tenga un espacio propio donde mostrar su colección y 
 
 <div align="center">
 
-<img src="assets/malafama-movil-actual.jpg" alt="Catálogo y ofertas de perfumes en celular" width="620">
+<img src="assets/malafama-movil-actual.jpg" alt="Catálogo y ofertas de perfumes en celular" width="780">
 
 </div>
 
